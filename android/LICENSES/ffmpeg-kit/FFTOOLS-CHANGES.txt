@@ -9,4 +9,4 @@ changes each file's header lists. Changes made in this repository, by date:
 2026-11-20  (Windows) prepare_app_arguments() keeps the arguments FFmpegKit
             passes instead of reading the host process's command line
 
-History: https://github.com/sk3llo/ffmpeg-kit/commits/android-apple-9.1-beta.1
+History: https://github.com/sk3llo/ffmpeg-kit/commits/android-9.1-beta.2
