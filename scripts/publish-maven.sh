@@ -32,16 +32,17 @@ echo "Artifact: ${COORD:-<not found in android/build.gradle.kts>}"
 echo "Task:     ${TASK}"
 echo
 
-# Sanity check: native libs must be present for all four ABIs.
+# Sanity check: the FFmpegKit library must be present for each published ABI (armeabi-v7a ships
+# only its NEON build, libffmpegkit_armv7a_neon.so).
 missing=0
-for abi in armeabi-v7a arm64-v8a x86 x86_64; do
-  if [ ! -f "android/src/main/jniLibs/${abi}/libffmpegkit.so" ]; then
-    echo "ERROR: missing android/src/main/jniLibs/${abi}/libffmpegkit.so" >&2
+for lib in arm64-v8a/libffmpegkit.so armeabi-v7a/libffmpegkit_armv7a_neon.so x86_64/libffmpegkit.so; do
+  if [ ! -f "android/src/main/jniLibs/${lib}" ]; then
+    echo "ERROR: missing android/src/main/jniLibs/${lib}" >&2
     missing=1
   fi
 done
 if [ "${missing}" -ne 0 ]; then
-  echo "Drop the FFmpeg 8.1.1 .so into android/src/main/jniLibs/<abi>/ before publishing." >&2
+  echo "Copy the packaged libraries into android/src/main/jniLibs/<abi>/ before publishing." >&2
   exit 1
 fi
 
