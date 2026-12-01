@@ -1,3 +1,8 @@
+## 3.0.0-beta02
+
+* A failing log or statistics callback no longer crashes the app (sk3llo/ffmpeg_kit_flutter#177). When the Java heap was full, or an app's callback threw an `Error`, the native callback thread aborted the process; now that one log line or statistics update is dropped and a warning goes to logcat.
+* Smaller: the AAR leaves out 32-bit x86 and the armeabi-v7a build without NEON, which FFmpegKit never loaded. It ships arm64-v8a, armeabi-v7a (NEON) and x86_64.
+
 ## 3.0.0-beta01
 
 * FFmpeg n9.1 (was n8.1.3), with FFmpeg 9's multi-threaded fftools, ported from FFmpegKitNext. The Java API is unchanged.
