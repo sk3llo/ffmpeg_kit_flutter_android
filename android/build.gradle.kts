@@ -15,7 +15,7 @@ mavenPublishing {
     publishToMavenCentral()
     signAllPublications()
 
-    coordinates("com.antonkarpenko", "ffmpeg-kit-full-gpl", "3.0.0-beta01")
+    coordinates("com.antonkarpenko", "ffmpeg-kit-full-gpl", "3.0.0-beta02")
 
     pom {
         name.set("FFmpegKit Full-GPL")
@@ -53,7 +53,7 @@ mavenPublishing {
 android {
     namespace = "com.antonkarpenko"
     compileSdk = 36
-    version = "3.0.0-beta01"
+    version = "3.0.0-beta02"
 
     defaultConfig {
         minSdk = 24
