@@ -13,7 +13,7 @@ mavenPublishing {
     publishToMavenCentral()
     signAllPublications()
 
-    coordinates("com.antonkarpenko", "ffmpeg-kit-audio", "3.0.0-beta02")
+    coordinates("com.antonkarpenko", "ffmpeg-kit-audio", "3.0.0")
 
     pom {
         name.set("FFmpegKit Audio")
@@ -45,7 +45,7 @@ mavenPublishing {
 android {
     namespace = "com.antonkarpenko"
     compileSdk = 36
-    version = "3.0.0-beta02"
+    version = "3.0.0"
 
     defaultConfig {
         minSdk = 24
