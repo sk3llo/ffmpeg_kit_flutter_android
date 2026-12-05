@@ -1,4 +1,4 @@
-FFmpegKit 9.1-beta.2 for Android, "https-gpl" variant
+FFmpegKit 9.1 for Android, "https-gpl" variant
 Slices: arm64-v8a, armeabi-v7a (NEON build) and x86_64.
 
 FFmpeg n9.1 (https://github.com/FFmpeg/FFmpeg/tree/n9.1), built as
@@ -16,7 +16,7 @@ fftools (LGPL-2.1-or-later), ported by FFmpegKitNext
 wrote ffmpeg_context.c; ffmpeg-kit/FFTOOLS-CHANGES.txt lists the changes.
 This variant is built with --enable-gpl and includes GPL-licensed libraries,
 so the bundle as a whole is distributed under GPL-3.0-or-later.
-Build scripts and wrapper source: https://github.com/sk3llo/ffmpeg-kit/tree/android-9.1-beta.2
+Build scripts and wrapper source: https://github.com/sk3llo/ffmpeg-kit/tree/android-apple-9.1
 (built at commit b637bfde5583).
 Toolchain: Android NDK r29 (29.0.14206865), clang 21.0.0 (r563880c).
 
