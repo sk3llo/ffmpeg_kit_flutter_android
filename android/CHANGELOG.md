@@ -1,3 +1,9 @@
+## 3.0.1
+
+* 16 KB page devices: every arm64-v8a and x86_64 library of FFmpegKit and FFmpeg now ends its read-only-after-load (RELRO) segment on a 16 KB boundary. Before, only the load segments were 16 KB aligned.
+* A log line from an FFmpeg context that has no name callback is formatted with the default name instead of calling a null pointer.
+* FFmpeg n9.1, built from sk3llo/ffmpeg-kit `76f7d04`. The licence notices name the `android-apple-9.1.1` tag.
+
 ## 3.0.0
 
 * FFmpeg n9.1, stable: the `3.0.0-beta02` native libraries, unchanged. Their licence notices name the `android-apple-9.1` tag.
