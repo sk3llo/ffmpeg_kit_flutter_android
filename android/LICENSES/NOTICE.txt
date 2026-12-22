@@ -1,4 +1,4 @@
-FFmpegKit 9.1 for Android, "audio" variant
+FFmpegKit 9.1.1 for Android, "audio" variant
 Slices: arm64-v8a, armeabi-v7a (NEON build) and x86_64.
 
 FFmpeg n9.1 (https://github.com/FFmpeg/FFmpeg/tree/n9.1), built as
@@ -14,8 +14,8 @@ See ffmpeg-kit/LICENSE. Its fftools/ files are modified copies of FFmpeg's
 fftools (LGPL-2.1-or-later), ported by FFmpegKitNext
 (https://github.com/arthenica/ffmpeg-kit-next, LGPL-3.0-or-later), which also
 wrote ffmpeg_context.c; ffmpeg-kit/FFTOOLS-CHANGES.txt lists the changes.
-Build scripts and wrapper source: https://github.com/sk3llo/ffmpeg-kit/tree/android-apple-9.1
-(built at commit b637bfde5583).
+Build scripts and wrapper source: https://github.com/sk3llo/ffmpeg-kit/tree/android-apple-9.1.1
+(built at commit 76f7d049c62f).
 Toolchain: Android NDK r29 (29.0.14206865), clang 21.0.0 (r563880c).
 
 Third-party libraries compiled into the binaries above. Each was built from
